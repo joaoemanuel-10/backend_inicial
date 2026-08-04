@@ -6,7 +6,9 @@ $resposta = [
   "mensagem" => "Olá meus amigos",
     "status" => "ok",
     "nome" => "João",
-    "time" => "Flamengo"
+    "sobrenome" => "Emanuel",
+    "idade" => "16",  
+     "time" => "Flamengo"
 ];
 
   echo json_encode($resposta);
